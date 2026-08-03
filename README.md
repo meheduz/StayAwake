@@ -48,7 +48,3 @@ The app icon is generated programmatically — see `make-icon.swift`:
 ```bash
 swift make-icon.swift build/icon_1024.png
 ```
-
-## License
-
-[MIT](LICENSE)
